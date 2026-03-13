@@ -43,3 +43,6 @@ All core code is in `namespace StVO`.
 export DATASETS_DIR=/path/to/datasets
 ./build/imagesStVO kitti/00 -c ../config/config_kitti.yaml -o 0 -n 1000 -s 1
 ```
+
+## Documentation
+- [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) — 完整的算法架构文档（中文），包含系统数据流、模块详解、位姿优化公式推导、依赖关系图、配置体系说明

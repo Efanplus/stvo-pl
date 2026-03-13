@@ -134,3 +134,17 @@ where we are processing the sequence 00 from the KITTI dataset (in our dataset f
 
 
 
+
+
+## 4. Documentation
+
+For a comprehensive analysis of the codebase architecture, algorithm details, and data flow, see [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md).
+
+It covers:
+- System pipeline and per-frame data flow
+- Module-by-module analysis (camera model, feature extraction, stereo matching, pose optimization)
+- Gauss-Newton optimization on SE(3) with analytical Jacobians
+- Grid-accelerated matching strategy
+- Robust statistics (MAD outlier rejection, Cauchy M-estimator)
+- Lie group math utilities (exp/log maps, adjoint representation, covariance propagation)
+- Configuration file system and parallelization strategy
